@@ -1,0 +1,65 @@
+====================================================================
+  JD ↔ RESUME MATCHER RESULTS
+====================================================================
+  JD Title    : DevOps Engineer
+  JD Skills   : ansible, aws, bash, docker, jenkins, kubernetes, linux, terraform
+  Corpus Size : 500 resumes
+  Candidates  : 499 (after Boolean OR pre-filter)
+
+Rank  Resume              Cosine   Skill%  Matched Skills
+--------------------------------------------------------------------
+1     resume_0299         0.1397    37.5%  aws, bash, linux
+2     resume_0264         0.0764    37.5%  aws, bash, linux
+3     resume_0129         0.0619    25.0%  bash, linux
+4     resume_0283         0.0587    25.0%  bash, linux
+5     resume_0178         0.0549    12.5%  aws
+6     resume_0203         0.0538    12.5%  bash
+7     resume_0256         0.0526     0.0%  
+8     resume_0298         0.0491    37.5%  aws, jenkins, linux
+9     resume_0260         0.0427     0.0%  
+10    resume_0238         0.0380    12.5%  linux
+
+--------------------------------------------------------------------
+  DETAILED VIEW — TOP 5
+--------------------------------------------------------------------
+
+  RANK 1: resume_0299
+    Cosine Score  : 0.1397  (14.0% match)
+    Skill Match   : 37.5%
+    Matched    : aws, bash, linux
+    Missing    : ansible, docker, jenkins, kubernetes, terraform
+
+  RANK 2: resume_0264
+    Cosine Score  : 0.0764  (7.6% match)
+    Skill Match   : 37.5%
+    Matched    : aws, bash, linux
+    Missing    : ansible, docker, jenkins, kubernetes, terraform
+
+  RANK 3: resume_0129
+    Cosine Score  : 0.0619  (6.2% match)
+    Skill Match   : 25.0%
+    Matched    : bash, linux
+    Missing    : ansible, aws, docker, jenkins, kubernetes, terraform
+
+  RANK 4: resume_0283
+    Cosine Score  : 0.0587  (5.9% match)
+    Skill Match   : 25.0%
+    Matched    : bash, linux
+    Missing    : ansible, aws, docker, jenkins, kubernetes, terraform
+
+  RANK 5: resume_0178
+    Cosine Score  : 0.0549  (5.5% match)
+    Skill Match   : 12.5%
+    Matched    : aws
+    Missing    : ansible, bash, docker, jenkins, kubernetes, linux, terraform
+
+--------------------------------------------------------------------
+  EVALUATION METRICS
+--------------------------------------------------------------------
+  Precision   = 0.1000  (10.0%)
+  Recall      = 1.0000  (100.0%)
+  F1-Score    = 0.1818
+  Precision@3 = 0.3333
+  Precision@5 = 0.2000
+  TP=1 | FP=9 | FN=0
+====================================================================

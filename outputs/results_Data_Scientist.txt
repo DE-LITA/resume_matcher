@@ -1,0 +1,65 @@
+====================================================================
+  JD ↔ RESUME MATCHER RESULTS
+====================================================================
+  JD Title    : Data Scientist
+  JD Skills   : aws, machine learning, numpy, pandas, python, scikit-learn, sql, tableau, tensorflow
+  Corpus Size : 500 resumes
+  Candidates  : 498 (after Boolean OR pre-filter)
+
+Rank  Resume              Cosine   Skill%  Matched Skills
+--------------------------------------------------------------------
+1     resume_0299         0.0925    22.2%  aws, python
+2     resume_0332         0.0786    44.4%  aws, python, sql, tableau
+3     resume_0244         0.0646    22.2%  sql, tableau
+4     resume_0264         0.0534    22.2%  aws, sql
+5     resume_0250         0.0506    11.1%  python
+6     resume_0221         0.0477     0.0%  
+7     resume_0133         0.0460    11.1%  sql
+8     resume_0316         0.0449    22.2%  python, sql
+9     resume_0230         0.0430    11.1%  sql
+10    resume_0231         0.0425    11.1%  sql
+
+--------------------------------------------------------------------
+  DETAILED VIEW — TOP 5
+--------------------------------------------------------------------
+
+  RANK 1: resume_0299
+    Cosine Score  : 0.0925  (9.2% match)
+    Skill Match   : 22.2%
+    Matched    : aws, python
+    Missing    : machine learning, numpy, pandas, scikit-learn, sql, tableau, tensorflow
+
+  RANK 2: resume_0332
+    Cosine Score  : 0.0786  (7.9% match)
+    Skill Match   : 44.4%
+    Matched    : aws, python, sql, tableau
+    Missing    : machine learning, numpy, pandas, scikit-learn, tensorflow
+
+  RANK 3: resume_0244
+    Cosine Score  : 0.0646  (6.5% match)
+    Skill Match   : 22.2%
+    Matched    : sql, tableau
+    Missing    : aws, machine learning, numpy, pandas, python, scikit-learn, tensorflow
+
+  RANK 4: resume_0264
+    Cosine Score  : 0.0534  (5.3% match)
+    Skill Match   : 22.2%
+    Matched    : aws, sql
+    Missing    : machine learning, numpy, pandas, python, scikit-learn, tableau, tensorflow
+
+  RANK 5: resume_0250
+    Cosine Score  : 0.0506  (5.1% match)
+    Skill Match   : 11.1%
+    Matched    : python
+    Missing    : aws, machine learning, numpy, pandas, scikit-learn, sql, tableau, tensorflow
+
+--------------------------------------------------------------------
+  EVALUATION METRICS
+--------------------------------------------------------------------
+  Precision   = 0.1000  (10.0%)
+  Recall      = 1.0000  (100.0%)
+  F1-Score    = 0.1818
+  Precision@3 = 0.3333
+  Precision@5 = 0.2000
+  TP=1 | FP=9 | FN=0
+====================================================================
